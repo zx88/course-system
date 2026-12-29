@@ -1,0 +1,13 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/main ./cmd/server"
+  bin = "./tmp/main"
+  delay = 600
+  include_ext = ["go", "yaml", "yml", "sql", "env"]
+  exclude_dir = ["tmp", "sql", ".git"]
+  stop_on_error = true
+
+[log]
+  time = true
